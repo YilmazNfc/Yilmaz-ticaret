@@ -1,2 +1,2 @@
-# Y-lmaz-ticaret
+# Yilmaz-ticaret
 NFC ödeme sistemi 
