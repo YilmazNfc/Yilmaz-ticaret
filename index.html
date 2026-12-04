@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yılmaz NFC</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#0d6efd,#5aa9ff);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+width:90%;
+max-width:400px;
+background:#fff;
+border-radius:20px;
+padding:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.info{
+background:#EEF4FF;
+border:2px solid #B8D4FF;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+font-weight:bold;
+word-break:break-word;
+}
+
+button,a{
+display:block;
+width:100%;
+padding:14px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+}
+
+.copy{
+background:#0d6efd;
+color:#fff;
+}
+
+.whatsapp{
+    width:82%;
+    margin:18px auto 0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:linear-gradient(90deg,#00C853,#00E676);
+    color:#fff;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:16px;
+    font-size:17px;
+    font-weight:bold;
+    box-shadow:0 8px 20px rgba(0,200,83,.35);
+    transition:.3s;
+}
+
+.whatsapp:hover{
+    transform:translateY(-2px);
+}
+
+.whatsapp img{
+    width:24px;
+    height:24px;
+}
+
+.whatsapp span:first-of-type{
+    flex:1;
+    margin-left:12px;
+    text-align:left;
+}
+
+.whatsapp span:last-child{
+    font-size:14px;
+    opacity:.9;
+}
+.nfc-text{
+    margin:18px auto;
+    width:78%;
+    padding:12px;
+    background:linear-gradient(90deg,#FFF7D6,#FFE58A);
+    border:2px solid #FFD54F;
+    border-radius:12px;
+    color:#8A5200;
+    font-size:15px;
+    font-weight:bold;
+    text-align:center;
+    line-height:1.5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+
+<h2>YILMAZ TİCARET</h2>
+
+<div class="info" id="iban">
+TR580001000638086462745002
+</div>
+  
+<button class="copy" onclick="copyText('iban')">
+IBAN Kopyala
+</button>
+
+<div class="info" id="isim">
+Hasan Yılmaz
+</div>
+
+<button class="copy" onclick="copyText('isim')">
+Ad Soyad Kopyala
+</button>
+  
+<p class="nfc-text">
+Bu NFC karta sahip olmak için bize WhatsApp'tan ulaşabilirsiniz.
+</p>
+
+<a class="whatsapp" href="https://wa.me/905443410072">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+    <span>WhatsApp</span>
+    <span>Yılmaz NFC</span>
+</a>
+</div>
+
+<script>
+function copyText(id){
+    const text=document.getElementById(id).innerText;
+    navigator.clipboard.writeText(text);
+    alert("Kopyalandı");
+}
+</script>
+</body>
+</html>
+</div>
+
+<script>
+function copyText(id){
+const text=document.getElementById(id).innerText;
+navigator.clipboard.writeText(text);
+alert("Kopyalandı");
+}
+</script>
+
+</body>
